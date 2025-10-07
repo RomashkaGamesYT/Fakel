@@ -1,0 +1,554 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCRAFT</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/css.css">
+    <link rel="stylesheet" href="fonts/style.css">
+</head>
+
+<header>
+  
+  <div class="flex justify-between items-center py-2.5 px-5 max-w-screen-2xl my-0 mx-auto">
+    <div class="text-right ml-4 mr-4 flex items-center transition-transform hover:scale-110 max-lg:hidden">
+      <a href="index.html"><img src="images/logo-wild.png" fetchpriority="high" width="50" height="50" decoding="async"></a>
+      <a href="index.html" class="py-1.5 px-4
+    transition duration-300 ease-in-out text-4xl font-bold">WCRAFT</a>
+    </div>
+    <div class="my-0 mr-3 ml-auto">
+
+  <nav>
+    <input id="burger-toggle" type="checkbox">
+    <label for="burger-toggle">
+      <span></span>
+    </label>
+    <ul class="header__list">
+      <li>
+        <li class="underlinecustom hover:text-[#66c600] py-1.5 px-4 ml-4 cursor-pointer font-semibold text-2xl"><a target="_blank" href="https://donate.wcraft.me/#shop">Магазин</a></li>
+        <li class="underlinecustom hover:text-[#66c600] py-1.5 px-4 ml-4 cursor-pointer font-semibold text-2xl"><a target="_blank" href="https://wcraft.gitbook.io/wcraft-wiki/pravila">Правила</a></li>
+        <li class="underlinecustom hover:text-[#66c600] py-1.5 px-4 ml-4 cursor-pointer font-semibold text-2xl"><a target="_blank" href="https://wcraft.gitbook.io/wcraft-wiki">Википедия</a></li>
+        <li class="underlinecustom hover:text-[#66c600] py-1.5 px-4 ml-4 cursor-pointer font-semibold text-2xl"><a target="_blank" href="https://wcraft.gitbook.io/wcraft-wiki/chastye-voprosy">FAQ</a></li>
+      
+    </ul>
+  </nav>
+
+  </div> 
+  </div>  
+
+</header>
+
+<banner class="">  
+  <div class="gradient-block">
+    <div>
+      <img src="images/banner.png" alt="Banner" class="banner-image pointer-events-none	">
+      <div class="text-overlay-title font-bold text-[5rem] leading-[0.8] text-white cursor-default">WCRAFT</div> <!-- Большая надпись -->
+      <div class="text-overlay-title-mini font-bold text-[1rem] leading-[0.8] pt-2 text-white cursor-default">Ванильный сервер Minecraft 1.21+ <span id="dynamic-header"></span></div> <!-- Маленькая надпись -->
+    </div>
+  </div>
+</banner>
+
+
+<body class="bg-[#111111]">
+
+<div class="text-white font-bold text-[3rem] pb-6 -mt-2 flex items-center justify-center cursor-default">
+  <a> О нас</a>
+</div>
+<div class="text-white font-semibold text-base max-w-[960px] px-4 my-0 mx-auto cursor-default">
+  <a>
+    WCRAFT — это ванильный сервер Minecraft, где отсутствуют донаты, приваты и гриферство,<br>но при этом есть интересные плагины, которые не портят, а лишь дополняют игру 💖<br><br> 
+
+    Наши плагины сохраняют любимую "ванильность", добавляя к ней только положительные элементы ☝️<br>
+    У нас нет приватов, телепортов, флая, автошахт, команд вроде /warp, /home, /tpa, /wand и подобных 👎<br><br>
+    
+    Игроки организуют мероприятия и ивенты, на которые приглашаются все желающие.<br>
+    Мы всегда рады помочь организовать такие события. Все анонсы публикуются в нашем Discord 📥<br><br>
+    
+    Правила очень простые, с ними разберется каждый 📕<br>Гриферы, читеры и прочие токсики у нас долго не задерживаются 💩<br>Чтобы начать игру, нужно заполнить заявку в Discord ✅
+    </a>
+</div>
+
+
+<more-bit-images class="cursor-default">
+
+  <div class="text-white font-bold text-5xl pb-6 mt-14 flex items-center justify-center cursor-default text-center">
+    <a>Наши преимущества</a>
+  </div>
+
+    <div class="flex flex-wrap justify-center items-center gap-x-4 gap-y-8 mt-4 mb-12 text-white font-semibold text-sm text-left"> <!--ЭТА СТРОЧКА ОТВЕЧАЕТ ЗА ВСЕ СЛЕДУЩИЕ БЛОКИ И ИХ ТЕКСТУ-->
+        
+      <div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform cursor-default hover:scale-105 max-lg:mb-2.5 hover-block-up">  <!--1 БЛОК-->
+
+        <div class="w-96">
+        <img src="images/dedforsite.png" alt="Олды среди серверов"> <!--ПРОБЛЕМА В КАРТИНКЕ С ДЕДОМ! СДЕЛАТЬ ТАКОГО ЖЕ РАЗМЕРА КАК И ОСТАЛЬНЫЕ КАРТИНКИ! ОНА ЛОМАЕТ ТЕКСТ И ОН КРИВО СТАВИТСЯ ПО СРАВНЕНИЮ С ОСТАЛЬНЫМИ 2МЯ ТЕКСТАМИ НА СТРОЧКЕ-->
+        <div class="error-message-up">Я легенда можно y*upaтb 💀</div>
+        </div>
+  
+          <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+          <a>
+            Давно на рынке
+          </a>
+          </div>
+  
+        <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+        <a>
+          Проект работает более 5ти лет 🤯<br>
+          05.04.2019 - 20.12.2020 — 1 СЕЗОН<br>
+          30.12.2020 - 03.07.2022 — 2 СЕЗОН<br>
+          04.07.2022 - 27.01.2023 — 3 СЕЗОН<br>
+          28.01.2023 - 07.06.2023 — 4 СЕЗОН<br>
+          13.06.2023 - 29.12.2023 — 5 СЕЗОН<br>
+          30.12.2023 - 09.10.2024 — 6 СЕЗОН<br>
+          10.10.2024 - СЕЙЧАС — 7 СЕЗОН<br><br>
+        </a>
+        </div>
+  
+    </div> <!--1 БЛОК-->
+
+
+
+  <div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform max-lg:mb-2.5 cursor-default hover:scale-105 hover-block-up">  <!--2 БЛОК-->
+    <div class="w-96">
+      <img src="images/bestadm.png" alt="Лучшие администраторы">
+      <div class="error-message-up">Школота на модерации 🍼</div>
+    </div>
+
+      <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto">
+      <a>
+        Опытная администрация
+      </a>
+      </div>
+
+    <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto leading-relaxed">
+    <a>
+      Наши администраторы — это игроки, обладающие опытом и заинтересованные в судьбе и развитии проекта 🤓<br><br><br>
+
+      Если вас ограбили или загриферили, сообщите об этом в нашем Discord<br>в канале "жалобы" ✍️<br><br>
+    </a>
+    </div>
+
+</div> <!--2 БЛОК-->
+
+<div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform cursor-default hover:scale-105 max-lg:mb-2.5 hover-block-up">  <!--3 БЛОК-->
+
+  <div class="w-96">
+    <img src="images/grifer.png" alt="20 TPS">
+    <div class="error-message-up">Язык отвалится пока прочитаешь 🥱</div>
+  </div>
+
+    <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+    <a>
+      Простые правила
+    </a>
+    </div>
+
+  <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+  <a>
+    Вы можете делать всё, что не противоречит правилам проекта. Как уже стало очевидно из заголовка, они простые 😉<br><br><br>
+    Вам предоставлена полная свобода действий: коммуницируйте, стройте, торгуйте, организуйте мероприятия 🤷‍♂️<br><br>
+  </a>
+  </div>
+
+</div> <!--3 БЛОК-->
+
+<div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform max-lg:mb-2.5 cursor-default hover:scale-105 hover-block-up">  <!--4 БЛОК-->
+
+  <div class="w-96">
+    <img src="images/tpslagaen.png" alt="20 TPS">
+    <div class="error-message-up">В среднем 8 тпс 💾</div>
+  </div>
+
+    <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+    <a>
+      Высокая стабильность
+    </a>
+    </div>
+
+  <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+  <a>
+    Мы используем мощное оборудование, оптимизированное ядро и детальную настройку всего, чего только можно 👌<br><br><br><br><br>
+
+    Всё это даёт играбельный ТПС 🔝<br><br>
+  </a>
+  </div>
+
+</div> <!--4 БЛОК-->
+
+<div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform cursor-default hover:scale-105 hover-block-down max-lg:mb-2.5">  <!--5 БЛОК-->
+
+  <div class="w-96">
+    <img src="images/pluginsbestpurellev.png" alt="20 TPS">
+    <div class="errormessage-down">Даже мы не знаем что там понакручено 🤨</div>
+  </div>
+
+    <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+    <a>
+      Разнообразие плагинов
+    </a>
+    </div>
+
+  <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+  <a>
+    Мы используем различные плагины и датапаки, которые обогащают ванильный Minecraft, но при этом не разрушают его ванильный геймплей 😶<br><br><br>
+    Из модификаций поддерживаются Plasmovoice и Emotecraft 🤤<br><br>
+  </a>
+  </div>
+
+</div> <!--5 БЛОК-->
+
+<div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform cursor-default hover:scale-105 hover-block-down max-lg:mb-2.5">  <!--6 БЛОК-->
+
+  <div class="w-96">
+    <img src="images/concom.png" alt="20 TPS">
+    <div class="errormessage-down">Да-да, ваше мнение очень важно для нас 😁</div>
+  </div>
+
+    <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+    <a>
+      Связь с аудиторией
+    </a>
+    </div>
+
+  <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+  <a>
+    Мы и наша аудитория образуем единое целое, нераздельно связанное сообщество.<br>
+    Мы всегда стремимся прислушиваться к мнению и пожеланиям наших игроков.<br>
+    Любой игрок может предложить какую-то идею, которую мы и остальные игроки обсудим, рассмотрим варианты реализации, вынесем конечный вердикт.<br><br>
+  </a>
+  </div>
+
+</div> <!--6 БЛОК-->
+
+<div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform cursor-default hover:scale-105 hover-block-down max-lg:mb-2.5">  <!--7 БЛОК-->
+
+  <div class="w-96">
+    <img src="images/elytratop1.png" alt="20 TPS">
+    <div class="errormessage-down">И расширениям в ширину 🍔</div>
+  </div>
+
+    <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+    <a>
+      Мы готовы к изменениям
+    </a>
+    </div>
+
+  <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+  <a>
+    Мы не разделяем консервативные взгляды, характерные для других серверов 🥫<br>
+    Напротив, мы открыты для изменений и готовы активно приспосабливаться к современным реалиям, но не забываем про самое главное — ванильность.<br>
+    Мы постоянно следим за новостями, выходом нового ПО и прочего 📈<br><br>
+  </a>
+  </div>
+
+</div> <!--7 БЛОК-->
+
+<div class="bg-[#151617] flex flex-col pl-3 items-center w-96 rounded-lg mx-4 transition-transform cursor-default hover:scale-105 hover-block-down max-lg:mb-2.5">  <!--8 БЛОК-->
+
+  <div class="w-96">
+    <img src="images/creeperrenderv1.png" alt="20 TPS">
+    <div class="errormessage-down">Да-да, это чистая правда 👩</div>
+  </div>
+
+    <div class="text-white font-bold text-2xl max-w-[960px] px-4 mt-0 mb-3 mx-auto cursor-default">
+    <a>
+      ЭТО ВСЁ БЕСПЛАТНО?
+    </a>
+    </div>
+
+  <div class="text-white font-semibold text-sm max-w-[960px] px-4 my-0 mx-auto cursor-default leading-relaxed">
+  <a>
+    Да, это АБСОЛЮТНО БЕСПЛАТНО! 💸<br>Вам только нужно подать заявку в нашем Discord.
+    Заполнение заявки займет не больше 4х минут. Но вы также можете зайти на сервер без заявки, хотя тогда сможете лишь гулять по нему.
+    Поэтому, ознакомьтесь, и если вам понравится, подавайте заявку :з<br><br>
+  </a>
+  </div>
+
+</div> <!--8 БЛОК-->
+
+    </div>
+
+</more-bit-images>
+
+<faq-dropdown class="font-semibold text-[#f5f5f5] flex justify-center items-center">
+  <div class="faq_3" unique-script-id="w-w-dm-id">
+    <div class="">
+      <div class="responsive-container-block">
+        <div class="responsive-container-block dropdown-container rounded-lg">
+          <p class="text-blk faq-head2 font-bold text-[3rem]">
+            Ответы на вопросы
+          </p>
+          <div class="container-block">
+            <div class="faq">
+              <span class="faq-question-container">
+                <p class="text-blk faq-questions text-lg">
+                  Нужна ли лицензия?
+                </p>
+                <img class="openimg image-block" src="icon/arrow.svg">
+              </span>
+              <div class="answer-box">
+                <p class="text-blk faq-answer">
+                  Нет, не нужна. Играть можно без лицензии 😏
+                </p>
+              </div>
+            </div>
+            <div class="faq">
+              <span class="faq-question-container">
+                <p class="text-blk faq-questions text-lg">
+                  На какой версии сервер?
+                </p>
+                <img class="openimg image-block" src="icon/arrow.svg">
+              </span>
+              <div class="answer-box">
+                <p class="text-blk faq-answer">
+                  Сервер стоит на 1.21.1 purpur, но игроки могут играть с любой версии, включая 1.21 - 1.21.3 JAVA и последней версии Bedrock 🧊
+                </p>
+              </div>
+            </div>
+            <div class="faq">
+              <span class="faq-question-container">
+                <p class="text-blk faq-questions text-lg">
+                  Что нужно для начала игры?
+                </p>
+                <img class="openimg" src="icon/arrow.svg">
+              </span>
+              <div class="answer-box">
+                <p class="text-blk faq-answer">
+                  Для начала игры нужно присоединиться к нашему Discord и подать заявку.<br>В самом верху, слева, над каналами, есть кнопка "Путеводитель по серверу", там всё подробно расписано 👌</p>
+                
+              </div>
+            </div>
+            <div class="faq">
+              <span class="faq-question-container">
+                <p class="text-blk faq-questions text-lg">
+                  Как часто происходят вайпы?
+                </p>
+                <img class="openimg" src="icon/arrow.svg">
+              </span>
+              <div class="answer-box">
+                <p class="text-blk faq-answer">
+                  Не чаще, чем в полгода. Не ждите лучшего момента, играйте сейчас 🎮
+                  </p>
+              </div>
+            </div>
+            <div class="faq">
+              <span class="faq-question-container">
+                <p class="text-blk faq-questions text-lg">
+                  Где можно узнать о сервере больше подробностей?
+                </p>
+                <img class="openimg" src="icon/arrow.svg">
+              </span>
+              <div class="answer-box">
+                <p class="text-blk faq-answer">
+                  На нашей <a target="_blank" href="https://wcraft.gitbook.io/wcraft-wiki">WIKI</a>! Там расписано про большинство наших отличий 🤯
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</faq-dropdown>
+
+
+
+</body>
+
+<!-- 3 кнопки -->
+
+<div class="flex flex-wrap justify-center items-center gap-4 my-4 text-white font-semibold text-sm text-left"> <!--ЭТА СТРОЧКА ОТВЕЧАЕТ ЗА ВСЕ СЛЕДУЩИЕ БЛОКИ И ИХ ТЕКСТУ--> 
+
+  <div>
+
+      <div class="text-white font-bold text-2xl pb-1 mt-12 flex items-center justify-center cursor-default">
+        <a>
+          
+        </a>
+      </div>
+
+    <h4 class="text-white font-semibold text-base cursor-default text-center"></h4>
+    
+      <div class="text-center py-4 font-semibold mx-6"><a class="btndiscord" href="https://discord.gg/da368ZZDFC">ЗАЙТИ В DISCORD</a></div>
+
+  </div>
+
+    <div>
+
+      <div class="text-white font-bold text-2xl pb-1 mt-12 flex items-center justify-center cursor-default"> <!-- 1 -->
+        <a>
+          
+        </a>
+      </div>
+
+    <h4 class="text-white font-semibold text-base cursor-default text-center"></h4>
+
+      <div class="text-center py-4 font-semibold mx-6"><a class="btnplay" href="https://discord.gg/da368ZZDFC">Играть бесплатно</a></div>
+
+    </div>
+
+    <div>
+
+      <div class="text-white font-bold text-2xl pb-1 mt-12 flex items-center justify-center cursor-default"> <!-- 2 -->
+        <a>
+          
+        </a>
+      </div>
+
+<!-- <div class="minecraft-button">fff</div> -->
+
+    <h4 class="text-white font-semibold text-base cursor-default text-center"></h4>
+
+      <div class="text-center py-4 font-semibold mx-6"><a class="btnbuy" href="https://donate.wcraft.me/#shop">Купить проходку</a></div>
+
+    </div>
+
+</div>
+
+<!-- 3 кнопки -->
+
+<footer class="text-white bg-[#202020]">
+
+  <div class="flex justify-between items-center py-2.5 px-5 max-w-screen-2xl my-0 mx-auto">
+    <div class="my-0 ml-0.5 mr-auto max-lg:mx-auto">
+      <div class="flex">
+          <a href="https://donate.wcraft.me/#shop" target="_blank" class="footer-btn-store max-lg:mx-2.5"> 
+            <img src="icon/shop-basket.svg" alt="Store" class="gradient-green rounded-md scale-150 p-2 m-4"></a>
+        <a href="https://wcraft.gitbook.io/wcraft-wiki/" target="_blank" class="footer-btn-wiki max-lg:mx-2.5">
+            <img src="icon/wiki-book.svg" alt="Wiki" class="gradient-blue rounded-md scale-150	 p-2 m-4"></a>
+        <a href="https://discord.gg/da368ZZDFC" target="_blank" class="footer-btn-discord max-lg:mx-2.5">
+            <img src="icon/discord.svg" alt="Discord" class="gradient-dark-blue rounded-md scale-150 p-2 m-4"></a>
+        <a id="Copy" class="footer-btn-copy max-lg:mx-2.5"> 
+          <img src="icon/copy.svg" alt="Store" class="gradient-cyan rounded-md scale-150 px-6 py-2 my-4 mx-6"></a>
+        <a class="text-white font-semibold text-sm max-w-[960px] px-4 my-auto mx-auto cursor-default leading-relaxed max-lg:hidden">WCRAFT, 2019-2025.<br>
+          Проект WCRAFT не относится к Mojang Studios
+            
+             
+          </a>
+      </div>
+
+      </div>
+
+    </div>
+
+</footer>
+
+</html>
+
+<script src="ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+
+<script>
+  function Clipboard_CopyTo(value) {
+var tempInput = document.createElement("input");
+tempInput.value = value;
+document.body.appendChild(tempInput);
+tempInput.select();
+document.execCommand("copy");
+document.body.removeChild(tempInput);
+}
+
+document.querySelector('#Copy').onclick = function() {
+Clipboard_CopyTo('mc.wcraft.me');
+alert('Айпи скопирован | Версия: 1.21+ | Подключайся :)')
+}
+</script>
+  
+<script type="text/javascript">
+$(function() {
+ 
+$(window).scroll(function() {
+ 
+if($(this).scrollTop() != 0) {
+ 
+$('#toTop').fadeIn();
+ 
+} else {
+ 
+$('#toTop').fadeOut();
+ 
+}
+ 
+});
+ 
+$('#toTop').click(function() {
+ 
+$('body,html').animate({scrollTop:0},800);
+ 
+});
+ 
+});
+</script>
+
+<script src="smoothscroll/smooth-scroll.js"></script>
+
+<script>
+  const words = [
+    "с пятилетним опытом",
+    "с интересными фишками",
+    "без доната",
+    "без привата",
+    "без гриферства",
+    "с желанием находить энтузиастов 💋",
+  ];
+let currentIndex = 0;
+let currentCharIndex = words[currentIndex].length; // Start at the end of the first word
+let isDeleting = false;
+let isPaused = true; // Start with a pause
+let pauseCounter = 0;
+
+function updateHeaderText() {
+  const headerElement = document.getElementById("dynamic-header");
+  const word = words[currentIndex];
+
+  if (isPaused) {
+    if (pauseCounter < 2) {
+      // Pause for 2 cursor blinks
+      pauseCounter++;
+      setTimeout(updateHeaderText, 1000); // Cursor blinks every second
+      return;
+    } else {
+      isDeleting = true;
+      isPaused = false;
+      pauseCounter = 0;
+    }
+  }
+
+  if (isDeleting) {
+    currentCharIndex--;
+    headerElement.textContent = word.substring(0, currentCharIndex);
+    if (currentCharIndex === 0) {
+      isDeleting = false;
+      currentIndex = (currentIndex + 1) % words.length;
+    }
+  } else {
+    currentCharIndex++;
+    headerElement.textContent = word.substring(0, currentCharIndex);
+    if (currentCharIndex === word.length) {
+      isPaused = true; // Start pausing
+    }
+  }
+
+  let timeout = isDeleting ? 50 : 150; // Speed up the erasing effect
+  setTimeout(updateHeaderText, timeout);
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  // Initialize with the first word and start with a pause
+  const headerElement = document.getElementById("dynamic-header");
+  headerElement.textContent = words[0];
+  updateHeaderText();
+});
+</script>
+
+
+<script>
+  $(document).ready(function() {
+  const faqs = document.querySelectorAll("[unique-script-id='w-w-dm-id'] .faq .faq-question-container");
+
+  faqs.forEach(function(faq) {
+    faq.addEventListener("click", function() {
+      $(faq).closest(".faq").toggleClass("active");
+    });
+  });
+})
+</script>
